@@ -1,0 +1,6 @@
+/* CSS Reset handled by MUI CssBaseline */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a1929; /* Match theme background to prevent flash */
+}
